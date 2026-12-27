@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 190" role="img" aria-label="Ghost Sync: Offline-first apps for small shops and clinics, in English and Urdu. React · TypeScript · Supabase">
+<rect x="1" y="1" width="408" height="188" rx="14" fill="#0b1f24" stroke="#2b5560" stroke-width="2"/>
+<circle cx="32" cy="42" r="6" fill="#5fe0b7"/>
+<text x="50" y="50" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#f3efe4">Ghost Sync</text>
+<text x="26" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" fill="#a9c3c4">Offline-first apps for small shops and</text>
+<text x="26" y="112" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" fill="#a9c3c4">clinics, in English and Urdu.</text>
+<text x="26" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#5fe0b7">React · TypeScript · Supabase</text>
+</svg>
