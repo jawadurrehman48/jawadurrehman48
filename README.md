@@ -1,20 +1,38 @@
-# 💫 About Me:
-🏫 I am a Computer Science Student at Institute of Space Technology.<br>🧑‍💻 I love using Software as a solution for every Problem.<br>🧑‍🎓 I’m currently doing BS in Computer Science.<br>🤓 Always learning new things.<br>🤔 I’m currently open for an Intern or a new job opportunity.<br>⚡ Fun Fact I like to play football.
+# Hi, I'm Jawad Ur Rehman 👋
 
+Computer Science student at the Institute of Space Technology, Islamabad. I build AI automation, web apps and Android apps.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/jawad.urrehman.18488/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/jawadurrehman48/) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/https://www.reddit.com/user/xMightyZeuSx) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/https://twitter.com/jawad4569) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/https://codepen.io/Jawad-Ur-Rehman) 
+- 🔭 Working on LLM chatbots, RAG systems and workflow automation
+- 🎓 BS Computer Science, graduating in 2027
+- 💼 Open to internships and job opportunities
+- ⚽ I like to play football
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=jawadurrehman48&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=jawadurrehman48&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jawadurrehman48&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Featured projects
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=jawadurrehman48&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+| Project | What it does | Built with |
+|---|---|---|
+| [ai-lead-automation-n8n](https://github.com/jawadurrehman48/ai-lead-automation-n8n) | Scores new leads with AI, saves them to Google Sheets and alerts Slack | n8n, Gemini |
+| [CiteWise](https://github.com/jawadurrehman48/CiteWise) | Answers questions about PDFs and cites the exact page | Python, Streamlit, Chroma |
+| [ghost-sync](https://github.com/jawadurrehman48/ghost-sync) | Offline-first apps for shops and clinics, in English and Urdu | React, TypeScript, Supabase |
+| [VibeFlow](https://github.com/jawadurrehman48/VibeFlow) | A small language and compiler that generates Python | C#, WPF |
+| [Listify](https://github.com/jawadurrehman48/Listify) | Kanban boards with real-time updates | Next.js, Firebase |
 
----
-[![](https://visitcount.itsvg.in/api?id=jawadurrehman48&icon=5&color=1)](https://visitcount.itsvg.in)
+## Tech stack
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+## GitHub streak
+
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=jawadurrehman48&theme=dark&hide_border=true)
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/jawadurrehman48/) · [Upwork](https://www.upwork.com/freelancers/~011a8acff4c0425644) · [Twitter](https://twitter.com/jawad4569) · [Facebook](https://www.facebook.com/jawad.urrehman.18488/) · [Reddit](https://www.reddit.com/user/xMightyZeuSx) · [CodePen](https://codepen.io/Jawad-Ur-Rehman)
