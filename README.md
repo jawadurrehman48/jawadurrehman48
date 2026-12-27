@@ -29,10 +29,6 @@ Computer Science student at the Institute of Space Technology, Islamabad. I buil
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-## GitHub streak
-
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=jawadurrehman48&theme=dark&hide_border=true)
-
 ## Connect with me
 
 [LinkedIn](https://www.linkedin.com/in/jawadurrehman48/) · [Upwork](https://www.upwork.com/freelancers/~011a8acff4c0425644) · [Twitter](https://twitter.com/jawad4569) · [Facebook](https://www.facebook.com/jawad.urrehman.18488/) · [Reddit](https://www.reddit.com/user/xMightyZeuSx) · [CodePen](https://codepen.io/Jawad-Ur-Rehman)
